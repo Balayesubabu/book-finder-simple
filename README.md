@@ -5,8 +5,11 @@ Simple Book Finder (plain React)
 How to run:
   1. npm install
   2. npm start
-  if these two or not working first run this command
+ 
+  -----------
+  If these two or not working first run this command
   1. rm -rf node_modules && npm install
+  ------------------------
   After run these
    1. npm install
    2. npm start
